@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'">
+  <title>Markdown Notes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="editor-pane">
+      <div class="pane-header">Editor</div>
+      <textarea id="editor" placeholder="Start writing..."></textarea>
+    </div>
+    <div class="preview-pane">
+      <div class="pane-header">Preview</div>
+      <div id="preview"></div>
+    </div>
+  </div>
+  <div class="status-bar">
+    <span id="status">Ready</span>
+    <span id="filepath"></span>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
